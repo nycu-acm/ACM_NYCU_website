@@ -6,6 +6,14 @@
 # -------------------------------------------------------------
 # -------------------------------------------------------------
 
+- authors: Jun-Chuan Chiew, Ching-Chun Huang, Chien-Yi Wang, Yi-Hsuan Tsai, Wei-Chen Chiu
+  date: '2026-12-29'
+  image: 'images/international-journals/2026_12_29_CATI.png'
+  publisher: 'Transactions on Machine Learning Research'
+  title: 'Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention'
+  type: journal
+  link: 'https://openreview.net/forum?id=J8039zf6Ym'
+
 - authors: Choon Chen LIM, Yuen Peng Loh, Lai-Kuan Wong, Ching-Chun Huang
   date: '2026-06-29'
   image: 'images/international-journals/25-LECY-Net.jpg'
