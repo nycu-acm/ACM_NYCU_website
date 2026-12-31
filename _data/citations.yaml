@@ -1,5 +1,15 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- authors: Chi Han Chen, Wen-Huang Cheng, Ching-Chun Huang
+  date: '2026-12-31'
+  image: images/international-journals/2026_12_31_RGLA-CLIP.png
+  publisher: Pattern Recognition Letters
+  title: "RGLA-CLIP: Residual Global\u2013Local Alignment for CLIP-Based Multi-Label\
+    \ Patch Understanding in Remote Sensing"
+  type: journal
+  link: null
+  plugin: sources.py
+  file: sources.yaml
 - authors: Jun-Chuan Chiew, Ching-Chun Huang, Chien-Yi Wang, Yi-Hsuan Tsai, Wei-Chen
     Chiu
   date: '2026-12-29'
