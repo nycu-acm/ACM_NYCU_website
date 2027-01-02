@@ -1,6 +1,6 @@
 ---
 title: "French Delegation Visit & Academic Exchange"
-image: "images/posts/2026-11-04-French-Delegation-Visit/1.jpg"
+image: "images/posts/2026-11-04-French-Delegation-Visit/1.png"
 tags: research-activity
 ---
 
@@ -23,32 +23,32 @@ The workshop provided a valuable opportunity for researchers to exchange ideas, 
 {% capture content %}
   {%
     include figure.html
-    image="images/posts/2026-11-04-French-Delegation-Visit/1.jpg"
+    image="images/posts/2026-11-04-French-Delegation-Visit/1.png"
   %}
 
   {%
     include figure.html
-    image="images/posts/2026-11-04-French-Delegation-Visit/2.jpg"
+    image="images/posts/2026-11-04-French-Delegation-Visit/2.png"
   %}
 
   {%
     include figure.html
-    image="images/posts/2026-11-04-French-Delegation-Visit/3.jpg"
+    image="images/posts/2026-11-04-French-Delegation-Visit/3.png"
   %}
 
   {%
     include figure.html
-    image="images/posts/2026-11-04-French-Delegation-Visit/4.jpg"
+    image="images/posts/2026-11-04-French-Delegation-Visit/4.png"
   %}
 
   {%
     include figure.html
-    image="images/posts/2026-11-04-French-Delegation-Visit/5.jpg"
+    image="images/posts/2026-11-04-French-Delegation-Visit/5.png"
   %}
 
   {%
     include figure.html
-    image="images/posts/2026-11-04-French-Delegation-Visit/6.jpg"
+    image="images/posts/2026-11-04-French-Delegation-Visit/6.png"
   %}
 
 {% endcapture %}
